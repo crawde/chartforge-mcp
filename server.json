@@ -1,13 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.chartforgeai/chartforge",
-  "description": "MCP server for ChartForge — generate 2x Retina charts, diagrams, and 13 McKinsey/FT editorial templates (Sankey, Waffle Matrix, Stacked Pillars, Choropleths) from text, CSV, or JSON",
+  "description": "McKinsey-grade charts & multi-slide 16:9 PowerPoint (.pptx) decks from CSV, JSON, or screenshots",
   "repository": {
     "url": "https://github.com/crawde/chartforge-mcp",
     "source": "github"
   },
-  "version": "0.1.5",
+  "version": "0.2.1",
   "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chartforgeai.com/mcp"
+    },
     {
       "type": "streamable-http",
       "url": "https://chartforgeai.com/api/mcp"
@@ -17,7 +21,7 @@
     {
       "registryType": "npm",
       "identifier": "chartforge-mcp",
-      "version": "0.1.5",
+      "version": "0.1.4",
       "transport": {
         "type": "stdio"
       },
