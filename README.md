@@ -1,5 +1,8 @@
 # ChartForge MCP Server & Meta Muse / AI Assistant Connector
 
+[![crawde/chartforge-mcp MCP server](https://glama.ai/mcp/servers/crawde/chartforge-mcp/badges/score.svg)](https://glama.ai/mcp/servers/crawde/chartforge-mcp)
+[![ChartForge MCP connector](https://glama.ai/mcp/connectors/com.chartforgeai/chartforge/badges/score.svg)](https://glama.ai/mcp/connectors/com.chartforgeai/chartforge)
+
 **Generate McKinsey, Financial Times & Economist-grade data charts and multi-slide editable 16:9 PowerPoint (`.pptx`) presentations directly inside Meta Muse, Claude, ChatGPT, Cursor, or Windsurf.**
 
 Powered by [ChartForge](https://chartforgeai.com) — map plain English, CSV/JSON datasets, or legacy Excel/BI chart screenshots into **1,624 editorial layouts** and export **editable 16:9 PowerPoint (`.pptx`) slides** (with embedded Office `asvg:svgBlip` vector SVG shapes), **2× Retina PNG**, **vector SVG**, **print PDF**, and **interactive web embeds** in ~15 seconds.
@@ -70,6 +73,15 @@ Connect with OAuth 2.1 + PKCE (`S256`) and granular `charts:read` (Read-Only) or
 10. **`redesign_chart_image`** — Extract data from an ugly Excel, Google Sheets, PowerPoint, or BI chart screenshot and rebuild it into a crisp editorial slide.
 11. **`build_slide_deck`** — Composite workflow: render **2 to 5 coordinated charts** in one unified theme and bundle them into a single **multi-slide 16:9 PowerPoint (`.pptx`) presentation**.
 12. **`delete_chart`** — Delete a user-owned `chartId` from account history.
+
+---
+
+## Glama MCP Directory & Online Inspector
+
+Explore [`crawde/chartforge-mcp` on Glama](https://glama.ai/mcp/servers/crawde/chartforge-mcp) and the hosted [ChartForge Remote MCP Connector (`com.chartforgeai/chartforge`)](https://glama.ai/mcp/connectors/com.chartforgeai/chartforge) before installing locally:
+
+- Browse all 12 scoped MCP tools, 6 workflow prompts, 3 CSV schema resources, and check the server's quality score
+- Test the server online directly in your browser using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
